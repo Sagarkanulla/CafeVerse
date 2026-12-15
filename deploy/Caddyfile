@@ -1,0 +1,11 @@
+{$CAFE_DOMAIN} {
+    redir / /cafe/ 302
+    reverse_proxy /cafe/* cafe:8080 {
+        flush_interval -1
+    }
+    header {
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy same-origin
+    }
+}

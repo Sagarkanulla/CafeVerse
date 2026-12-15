@@ -1,0 +1,12 @@
+CafeVerse application source is provided under the MIT license in LICENSE.
+Third-party components retain their own licenses.
+
+ZXing core 3.5.3, ZXing authors, Apache License 2.0
+https://github.com/zxing/zxing/tree/zxing-3.5.3
+See APACHE-2.0.txt.
+
+H2 Database Engine 2.3.232, H2 Group
+https://github.com/h2database/h2database/tree/version-2.3.232
+https://h2database.com/html/license.html
+H2 is available under the MPL 2.0 or EPL 1.0.
+Source archive https://repo.maven.apache.org/maven2/com/h2database/h2/2.3.232/h2-2.3.232-sources.jar

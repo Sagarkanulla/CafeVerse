@@ -1,0 +1,38 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+admin-key.txt
+*.pem
+*.key
+*.p12
+*.jks
+
+# Tomcat, H2 and user uploads
+data/
+uploads/
+logs/
+work/
+temp/
+*.db
+*.bak
+*.sql
+*.log
+
+# Downloaded dependencies and build outputs
+WEB-INF/lib/
+WEB-INF/classes/
+WEB-INF/release/
+*.jar
+*.class
+*.war
+*.zip
+__pycache__/
+*.pyc
+
+# Local editor and unused legacy artwork
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+/cafeimage.jpg

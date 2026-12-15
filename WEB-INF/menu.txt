@@ -1,0 +1,24 @@
+coffee0|Iced Latte|16000|Cold milk and espresso poured over ice.
+coffee1|Mocha Cappuccino|19500|Espresso, chocolate and a thick cap of milk foam.
+coffee2|Salted Caramel Latte|21000|Toasted caramel, steamed milk and a pinch of sea salt.
+coffee3|Iced Caramel Latte|22000|Chilled espresso and milk with a caramel swirl.
+coffee4|Iced Americano|14500|Espresso over cold water and ice.
+coffee5|Cafe Mocha|19500|Dark chocolate stirred into espresso with steamed milk.
+coffee6|Black Cold Brew Coffee|18000|Slow-steeped coffee served black over ice.
+coffee7|Espresso|9500|A short, concentrated shot with golden crema.
+coffee8|Americano|12500|Espresso lengthened with hot water.
+coffee9|Iced Mocha Coffee|21000|Cold milk, chocolate and espresso shaken with ice.
+coffee10|Iced Coffee|15000|Freshly brewed coffee cooled over ice.
+coffee11|Flat White|17500|Double espresso with a thin layer of silky microfoam.
+cake0|Apple Pie à la Mode|24000|Warm spiced apples in pastry with vanilla ice cream.
+cake1|Belgian Chocolate|18000|Rich Belgian chocolate with a smooth cocoa finish.
+cake2|Cookie Butter|14000|Spiced biscuit spread with crunchy cookie crumbs.
+cake3|Cotton Candy|8500|A cloud of spun sugar that melts on your tongue.
+cake4|Carrot Cake|16000|Spiced carrot sponge with cream cheese frosting.
+cake5|Cream Cheese|15000|A cool, tangy cream cheese dessert on a biscuit base.
+cake6|Choco Cake|19000|Chocolate sponge layered with cocoa frosting.
+cake7|Cream Vanilla|13500|Soft vanilla sponge with whipped cream.
+cake8|Honeycomb cake|16500|Golden cake with a crisp honeycomb topping.
+cake9|Mango cake|19500|Mango cream and soft sponge topped with ripe fruit.
+cake10|Fruit Parfait|17500|Layers of fruit, cream and crunchy granola.
+cake11|Sherry Affogato|21000|Vanilla ice cream with espresso and a splash of sherry.

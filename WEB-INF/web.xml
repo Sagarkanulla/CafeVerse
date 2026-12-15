@@ -1,0 +1,27 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="6.0">
+  <display-name>CafeVerse</display-name>
+  <servlet>
+    <servlet-name>Cafe</servlet-name>
+    <servlet-class>cafe.Cafe</servlet-class>
+    <load-on-startup>1</load-on-startup>
+    <async-supported>true</async-supported>
+    <multipart-config>
+      <max-file-size>3145728</max-file-size>
+      <max-request-size>3200000</max-request-size>
+    </multipart-config>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Cafe</servlet-name>
+    <url-pattern>*.html</url-pattern>
+    <url-pattern>/home.html</url-pattern>
+    <url-pattern>/login.jsp</url-pattern>
+    <url-pattern>/signup.jsp</url-pattern>
+    <url-pattern>/order_success.jsp</url-pattern>
+  </servlet-mapping>
+  <session-config>
+    <session-timeout>30</session-timeout>
+    <cookie-config><http-only>true</http-only></cookie-config>
+    <tracking-mode>COOKIE</tracking-mode>
+  </session-config>
+  <welcome-file-list><welcome-file>home.html</welcome-file></welcome-file-list>
+</web-app>

@@ -1,0 +1,31 @@
+services:
+  cafe:
+    image: tomcat:10.1-jdk21-temurin
+    restart: unless-stopped
+    environment:
+      CAFE_ADMIN_KEY: ${CAFE_ADMIN_KEY:?Set a private random administrator key}
+      CAFE_DB_PASSWORD: ${CAFE_DB_PASSWORD:?Set a private database password}
+      CAFE_PUBLIC_URL: https://${CAFE_DOMAIN:?Set your domain}/cafe
+      JAVA_TOOL_OPTIONS: -Duser.timezone=Asia/Kolkata
+    volumes:
+      - ./cafe.war:/usr/local/tomcat/webapps/cafe.war:ro
+      - ./server.xml:/usr/local/tomcat/conf/server.xml:ro
+      - cafe-data:/usr/local/tomcat/data
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      - cafe
+    environment:
+      CAFE_DOMAIN: ${CAFE_DOMAIN:?Set your domain}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+      - proxy-config:/config
+volumes:
+  cafe-data:
+  certificates:
+  proxy-config:
